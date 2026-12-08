@@ -1,0 +1,511 @@
+EmployeeID,Name,Age,Gender,Department,JobRole,JoiningDate,MonthlySalary,PerformanceRating,ExperienceYears,EmploymentStatus
+EMP0481,Aditya Gupta,21.0,Female,Finance,Finance Manager,2023-03-17,92516.0,2.0,,Resigned
+EMP0450,Karthik Nair,54.0,Other,Finance,Financial Analyst,2016-12-09,41933.0,3.0,12.0,Resigned
+EMP0476,Aditya Singh,60.0,Other,Marketing,SEO Analyst,2016-07-05,148431.0,4.0,17.0,RESIGNED
+EMP0435,Sneha Reddy,21.0,Other,Marketing,Marketing Manager,2025-12-18,119878.0,2.0,1.0,RESIGNED
+EMP0369,Karthik Verma,38.0,Other,Marketing,Marketing Manager,2023-12-25,130262.0,4.0,2.0,Active
+EMP0056,Aditya Patel,40.0,Other,Finance,Finance Manager,2023-08-12,30314.0,1.0,9.0,Resigned
+EMP0323,Sneha Iyer,52.0,Male,Operations,Operations Manager,2022-05-16,110716.0,1.0,3.0,Resigned
+EMP0077,Ishita Singh,21.0,Other,Finance,Financial Analyst,2025-06-04,52844.0,1.0,1.0,Resigned
+EMP0151,Nikhil Pillai,59.0,Other,Sales,Sales Manager,2015-12-13,141825.0,3.0,3.0,Resigned
+EMP0348,Karthik Patel,52.0,Other,Operations,Team Lead,2016-02-06,22415.0,2.0,10.0,Active
+EMP0416,Nikhil Das,37.0,Other,Marketing,SEO Analyst,2019-11-04,55093.0,1.0,9.0,Active
+EMP0221,Arjun Singh,40.0,Other,Operations,Operations Manager,2025-02-09,41286.0,2.0,9.0,Active
+EMP0118,Ananya Joshi,57.0,Female,HR,Recruiter,2016-02-03,129153.0,5.0,14.0,Active
+EMP0250,Vikram Patel,60.0,Other,IT,Software Engineer,2020-02-12,63633.0,,18.0,Active
+EMP0174,Arjun Menon,48.0,Other,Sales,Account Manager,2024-03-21,79158.0,1.0,17.0,Active
+EMP0094,Aarav Joshi,59.0,Female,Operations,Team Lead,2021-07-22,45228.0,5.0,3.0,Active
+EMP0326,Aditya Nair,60.0,Other,Operations,Operations Manager,2021-06-07,71686.0,1.0,12.0,Active
+EMP0276,Rohan Pillai,59.0,Female,IT,Data Analyst,2023-04-10,86398.0,3.0,20.0,Active
+EMP0343,Rohan Singh,,Female,HR,Recruiter,2024-09-05,115888.0,4.0,9.0,Resigned
+EMP0071,Kavya Menon,42.0,Other,Finance,Accountant,2018-04-15,77692.0,5.0,0.0,Active
+EMP0201,Arjun Menon,53.0,Male,HR,HR Manager,2021-02-21,135460.0,1.0,15.0,Active
+EMP0010,Ishita Menon,59.0,Female,Operations,Operations Manager,2024-10-28,108774.0,4.0,9.0,Active
+EMP0251,Nikhil Singh,30.0,Male,Finance,Financial Analyst,2015-10-25,123592.0,4.0,8.0,Resigned
+EMP0409,Nikhil Joshi,32.0,Male,HR,Recruiter,2023-03-19,117951.0,2.0,,Resigned
+EMP0424,Rahul Das,29.0,Female,Finance,Accountant,2020-12-18,91884.0,4.0,9.0,Resigned
+EMP0452,Kavya Sharma,48.0,Other,Finance,Accountant,2022-03-07,22159.0,5.0,16.0,Active
+EMP0173,Pooja Rao,59.0,Female,Sales,Sales Manager,2016-04-28,120830.0,5.0,19.0,Active
+EMP0031,Pooja Verma,55.0,,IT,Data Analyst,2025-02-04,59580.0,3.0,5.0,Active
+EMP0449,Aditya Rao,29.0,Other,Finance,Finance Manager,2019-12-24,36316.0,4.0,9.0,Resigned
+EMP0091,Arjun Patel,59.0,Female,HR,HR Executive,2020-06-28,25182.0,3.0,,Active
+EMP0382,Arjun Gupta,30.0,Other,Sales,Account Manager,2016-10-09,,5.0,6.0,Resigned
+EMP0132,Pooja Singh,42.0,Other,Operations,Team Lead,2021-12-18,31275.0,2.0,16.0,Resigned
+EMP0365,Aarav Verma,33.0,Female,Finance,Financial Analyst,2018-04-26,134219.0,4.0,13.0,Active
+EMP0074,Priya Verma,41.0,Male,sales,Sales Executive,2018-06-23,24830.0,4.0,9.0,Active
+EMP0211,Divya Rao,41.0,Female,Operations,Operations Manager,2020-07-09,144679.0,1.0,7.0,Resigned
+EMP0330,Ishita Rao,32.0,Female,Finance,Finance Manager,2022-04-20,147019.0,5.0,7.0,Active
+EMP0370,Ananya Gupta,,Male,HR,Recruiter,2020-12-19,88688.0,1.0,8.0,Resigned
+EMP0102,Vikram Pillai,39.0,Female,Operations,Operations Executive,2017-09-22,56392.0,2.0,11.0,Resigned
+EMP0219,Ishita Das,41.0,Other,Operations,Team Lead,2024-04-09,72249.0,2.0,9.0,Active
+EMP0155,Priya Patel,47.0,Male,IT,System Administrator,2015-01-20,113874.0,5.0,20.0,Resigned
+EMP0226,Divya Menon,54.0,Male,Finance,Accountant,2022-01-05,93190.0,4.0,17.0,Active
+EMP0400,Pooja Patel,21.0,Other,Sales,Sales Manager,2025-12-05,57922.0,2.0,1.0,Active
+EMP0064,  karthik das  ,47.0,Male,HR,Recruiter,2022-12-31,142162.0,4.0,15.0,Active
+EMP0003,Kavya Sharma,42.0,Female,marketing,Marketing Executive,2023-02-04,119426.0,4.0,20.0,
+EMP0442,Kavya Gupta,52.0,Other,IT,Data Analyst,2024-03-25,52019.0,1.0,2.0,Resigned
+EMP0341,Vikram Menon,31.0,Female,Marketing,Marketing Executive,2022-07-03,47541.0,5.0,3.0,Resigned
+EMP0083,Ananya Pillai,27.0,Male,Operations,Operations Manager,2018-01-27,38873.0,,4.0,Resigned
+EMP0285,Ishita Iyer,58.0,Female,IT,Data Analyst,2021-06-24,108349.0,2.0,20.0,Resigned
+EMP0210,Aditya Verma,27.0,Other,Marketing,SEO Analyst,2021-08-11,107562.0,1.0,5.0,Active
+EMP0472,Arjun Verma,35.0,,HR,HR Manager,2017-05-30,102052.0,2.0,8.0,Resigned
+EMP0182,Nikhil Kumar,49.0,Other,IT,QA Engineer,2016-11-26,69508.0,1.0,8.0,Active
+EMP0078,Ananya Iyer,25.0,Female,IT,System Administrator,2024-02-22,136165.0,1.0,1.0,Active
+EMP0297,Vikram Verma,27.0,Male,Marketing,Marketing Executive,2018-03-11,36345.0,3.0,0.0,Active
+EMP0453,Karthik Das,21.0,Other,IT,QA Engineer,2015-05-08,88107.0,1.0,1.0,Resigned
+EMP0496,Vikram Iyer,37.0,Male,Sales,Account Manager,2016-12-08,31957.0,1.0,10.0,Active
+EMP0426,Aditya Rao,31.0,Male,Finance,Financial Analyst,2021-11-18,30208.0,2.0,6.0,Active
+EMP0034,Nikhil Kumar,53.0,Female,Sales,Sales Executive,2016-11-01,64789.0,1.0,6.0,Active
+EMP0080,Ananya Gupta,55.0,Other,Marketing,Marketing Executive,2017-02-28,57905.0,2.0,0.0,Resigned
+EMP0418,Vikram Patel,47.0,Male,Marketing,Marketing Manager,2022-04-17,61044.0,1.0,15.0,RESIGNED
+EMP0168,Arjun Iyer,52.0,Other,IT,Data Analyst,2017-03-07,23865.0,5.0,16.0,Resigned
+EMP0069,Vikram Sharma,46.0,Male,Sales,Sales Manager,2021-11-03,87927.0,5.0,6.0,Active
+EMP0001,Ananya Sharma,24.0,Other,Operations,Team Lead,2022-03-15,78176.0,3.0,4.0,Active
+EMP0085,Vikram Reddy,58.0,Male,Marketing,Marketing Manager,2023-06-06,96383.0,3.0,14.0,Resigned
+EMP0012,Aditya Iyer,22.0,Male,IT,System Administrator,2016-09-11,117152.0,4.0,2.0,Active
+EMP0230,Aarav Sharma,40.0,Male,Sales,Sales Manager,2023-06-16,110212.0,5.0,11.0,Resigned
+EMP0023,Aditya Menon,32.0,Male,Sales,Account Manager,2021-02-10,80741.0,3.0,12.0,Resigned
+EMP0324,Nikhil Nair,27.0,Male,HR,HR Executive,2020-07-31,37533.0,5.0,7.0,Resigned
+EMP0079,Kavya Nair,50.0,Other,IT,System Administrator,2019-01-15,98721.0,4.0,3.0,Resigned
+EMP0248,Arjun Gupta,34.0,Male,Operations,Team Lead,2016-05-12,60115.0,1.0,0.0,Resigned
+EMP0073,Divya Iyer,54.0,Female,Sales,Account Manager,2017-06-16,136362.0,1.0,18.0,Active
+EMP0475,Aditya Kumar,22.0,Male,Operations,Operations Executive,2015-09-03,73009.0,4.0,2.0,Active
+EMP0336,Nikhil Kumar,60.0,Other,Operations,Team Lead,2019-08-12,140301.0,3.0,3.0,Resigned
+EMP0019,Vikram Reddy,38.0,Other,Finance,Finance Manager,2024-04-04,71597.0,5.0,16.0,Resigned
+EMP0281,Vikram Nair,55.0,Female,Finance,Finance Manager,2018-04-19,63279.0,1.0,5.0,Active
+EMP0125,Karthik Menon,38.0,Other,Operations,Team Lead,2016-10-25,75362.0,4.0,10.0,Resigned
+EMP0443,Karthik Reddy,48.0,Male,HR,HR Manager,2021-08-27,36810.0,1.0,16.0,Active
+EMP0249,Ishita Iyer,41.0,Other,HR,Recruiter,2025-08-06,84682.0,5.0,16.0,Active
+EMP0040,Kavya Nair,24.0,Male,IT,QA Engineer,2016-04-19,65385.0,5.0,4.0,Resigned
+EMP0461,Priya Menon,31.0,Other,Finance,Finance Manager,2021-04-08,134521.0,5.0,,Resigned
+EMP0047,Aditya Sharma,39.0,Female,HR,Recruiter,2015-03-20,119091.0,,17.0,Active
+EMP0302,Pooja Rao,30.0,Other,Operations,Operations Executive,2020-04-12,132499.0,4.0,10.0,Active
+EMP0196,Karthik Rao,30.0,Male,Operations,Operations Executive,2021-04-19,66911.0,3.0,2.0,Resigned
+EMP0359,Vikram Kumar,44.0,Female,HR,Recruiter,2018-10-13,,3.0,18.0,Resigned
+EMP0105,Aditya Rao,35.0,Female,Marketing,SEO Analyst,2017-02-11,127557.0,2.0,3.0,Resigned
+EMP0282,Sneha Singh,27.0,Other,Finance,Finance Manager,2024-08-13,22196.0,2.0,7.0,Resigned
+EMP0149,Arjun Iyer,53.0,Other,Operations,Operations Executive,2021-12-24,56628.0,4.0,16.0,Active
+EMP0156,Nikhil Pillai,59.0,Male,IT,QA Engineer,2016-04-21,56684.0,5.0,8.0,Resigned
+EMP0447,Arjun Reddy,46.0,Other,IT,Software Engineer,2025-04-28,39663.0,3.0,1.0,Resigned
+EMP0183,  vikram gupta  ,51.0,Other,Operations,Operations Executive,2019-02-21,147444.0,3.0,3.0,Active
+EMP0070,Arjun Singh,31.0,Female,Finance,Finance Manager,2025-04-19,45130.0,1.0,11.0,Active
+EMP0245,Karthik Sharma,46.0,Female,Marketing,SEO Analyst,2025-07-30,105725.0,3.0,11.0,Resigned
+EMP0299,Ishita Reddy,31.0,Male,Marketing,Marketing Executive,2015-04-28,64636.0,3.0,10.0,Resigned
+EMP0413,Divya Reddy,56.0,Female,Finance,Financial Analyst,2016-08-23,114132.0,3.0,11.0,Active
+EMP0026,Aarav Pillai,,Other,Sales,Sales Manager,2023-06-01,95549.0,4.0,1.0,Active
+EMP0303,Karthik Reddy,34.0,Female,IT,QA Engineer,2023-03-09,64334.0,2.0,4.0,Active
+EMP0494,Vikram Iyer,28.0,Female,it,QA Engineer,2022-06-23,25453.0,2.0,6.0,Resigned
+EMP0181,Priya Patel,21.0,Other,Sales,Account Manager,2017-05-30,135171.0,3.0,0.0,Resigned
+EMP0375,Rohan Das,22.0,Other,Marketing,Marketing Manager,2021-08-21,142517.0,3.0,2.0,Resigned
+EMP0133,Rahul Iyer,28.0,Female,IT,QA Engineer,2015-05-22,47907.0,3.0,8.0,Active
+EMP0342,Pooja Das,55.0,Male,Sales,Sales Manager,2025-01-14,53202.0,2.0,20.0,Active
+EMP0438,  kavya das  ,32.0,Male,operations,Operations Executive,2017-11-01,81107.0,3.0,6.0,Resigned
+EMP0177,Pooja Nair,24.0,Male,Sales,Account Manager,2019-12-09,41867.0,5.0,4.0,Resigned
+EMP0311,Ananya Joshi,32.0,Other,Operations,Operations Manager,2020-11-12,101247.0,3.0,12.0,Resigned
+EMP0350,Rohan Verma,60.0,Other,Operations,Operations Executive,2019-02-24,125038.0,4.0,20.0,Active
+EMP0486,Rahul Patel,43.0,Male,HR,Recruiter,2019-03-29,118589.0,2.0,3.0,
+EMP0138,Arjun Pillai,53.0,Male,HR,Recruiter,2021-07-13,78984.0,4.0,8.0,Resigned
+EMP0498,Pooja Menon,35.0,Female,operations,Team Lead,2015-08-11,89220.0,2.0,5.0,Resigned
+EMP0272,Nikhil Sharma,40.0,Female,Sales,Sales Manager,2016-06-23,35186.0,2.0,7.0,Resigned
+EMP0441,Divya Iyer,35.0,Other,HR,HR Executive,2015-06-07,65024.0,3.0,0.0,Resigned
+EMP0354,Aditya Iyer,58.0,Male,Operations,Operations Executive,2020-02-22,30663.0,1.0,10.0,Active
+EMP0087,Aarav Iyer,24.0,Male,Marketing,Marketing Executive,2024-02-01,38775.0,3.0,4.0,Resigned
+EMP0076,Arjun Gupta,24.0,Male,Operations,Team Lead,2023-03-20,70639.0,2.0,4.0,Active
+EMP0448,Arjun Gupta,52.0,Female,HR,HR Manager,2017-12-23,82951.0,5.0,5.0,Resigned
+EMP0016,Rohan Verma,40.0,Female,Operations,Operations Executive,,94256.0,4.0,6.0,Active
+EMP0204,Sneha Nair,54.0,Other,IT,QA Engineer,,27333.0,1.0,8.0,Active
+EMP0275,Pooja Das,56.0,Female,Finance,Accountant,2019-12-12,75809.0,5.0,7.0,Resigned
+EMP0394,Priya Singh,50.0,Other,HR,HR Executive,2020-02-27,129419.0,1.0,7.0,Active
+EMP0020,Kavya Menon,32.0,Male,Operations,Team Lead,2022-07-05,103506.0,0.0,5.0,
+EMP0454,Arjun Nair,24.0,Female,HR,Recruiter,2023-01-03,37134.0,5.0,4.0,Active
+EMP0339,Arjun Joshi,51.0,Female,IT,Data Analyst,2022-03-26,72561.0,1.0,18.0,Resigned
+EMP0057,Rohan Joshi,,Female,Sales,Sales Executive,2022-05-20,-5000.0,3.0,10.0,Resigned
+EMP0334,Nikhil Reddy,36.0,Other,Operations,Team Lead,2022-06-15,90180.0,4.0,15.0,Resigned
+EMP0011,Divya Joshi,51.0,Male,IT,Software Engineer,2019-01-02,81740.0,3.0,4.0,Active
+EMP0239,Ishita Joshi,37.0,Female,IT,Software Engineer,2016-11-15,111988.0,3.0,5.0,Resigned
+EMP0406,Aditya Verma,39.0,Male,Marketing,Marketing Manager,2025-06-14,89272.0,2.0,12.0,Resigned
+EMP0308,Rahul Das,,Male,Operations,Operations Executive,2016-03-20,112402.0,4.0,2.0,
+EMP0469,Aditya Gupta,37.0,Other,Sales,Sales Manager,"Jan 01, 2021",116438.0,3.0,8.0,Active
+EMP0432,Arjun Kumar,40.0,Female,HR,HR Manager,2021-12-15,126062.0,2.0,9.0,Active
+EMP0490,Vikram Iyer,56.0,Male,HR,Recruiter,2022-02-09,121605.0,1.0,16.0,Resigned
+EMP0026,Aarav Pillai,,Other,Sales,Sales Manager,2023-06-01,95549.0,4.0,1.0,Active
+EMP0366,Ishita Joshi,57.0,Male,Finance,Financial Analyst,2025-10-30,100587.0,5.0,2.0,Active
+EMP0043,Arjun Das,31.0,Male,HR,HR Executive,2023-09-06,79518.0,4.0,11.0,Resigned
+EMP0141,Priya Das,41.0,Male,IT,Data Analyst,2016-11-04,43925.0,1.0,12.0,Resigned
+EMP0419,  arjun pillai  ,56.0,Other,IT,QA Engineer,2023-11-09,47319.0,1.0,6.0,ACTIVE
+EMP0317,Arjun Iyer,32.0,Male,IT,Software Engineer,2020-09-01,74995.0,4.0,4.0,Resigned
+EMP0127,Divya Joshi,50.0,Male,Sales,Account Manager,2019-10-10,70571.0,1.0,,Resigned
+EMP0333,Aditya Das,45.0,Female,Marketing,SEO Analyst,,9999999.0,3.0,12.0,Resigned
+EMP0032,Pooja Das,47.0,Female,Operations,Team Lead,2021-02-16,86642.0,4.0,2.0,Resigned
+EMP0114,Priya Nair,30.0,Female,Operations,Operations Manager,2017-09-29,104249.0,3.0,4.0,Active
+EMP0154,Divya Singh,52.0,Female,IT,System Administrator,2020-04-10,39910.0,2.0,12.0,Active
+EMP0212,Divya Singh,60.0,Female,Marketing,Marketing Manager,2023-06-30,76332.0,2.0,9.0,Resigned
+EMP0423,Arjun Menon,32.0,Female,IT,Software Engineer,2025-01-22,138522.0,4.0,12.0,Resigned
+EMP0058,Ananya Kumar,58.0,Other,Marketing,Marketing Executive,2021-04-16,91407.0,3.0,3.0,Resigned
+EMP0267,Meera Menon,38.0,Female,HR,HR Manager,2019-09-04,125352.0,3.0,15.0,Active
+EMP0025,Rohan Kumar,38.0,Male,Operations,Team Lead,2022-03-14,82300.0,5.0,14.0,Active
+EMP0018,Pooja Gupta,49.0,Other,HR,Recruiter,2018-06-09,120284.0,5.0,2.0,Active
+EMP0186,Pooja Verma,58.0,Other,Finance,Accountant,2018-04-25,75551.0,3.0,11.0,Active
+EMP0067,Kavya Das,42.0,Female,Marketing,Marketing Executive,2018-05-30,128213.0,3.0,7.0,Active
+EMP0403,Nikhil Iyer,40.0,Female,HR,HR Executive,2016-09-07,139998.0,4.0,8.0,Resigned
+EMP0397,Pooja Rao,47.0,Other,,Operations Executive,2015-08-06,118108.0,4.0,13.0,Resigned
+EMP0095,Nikhil Sharma,50.0,Other,HR,HR Executive,2019-10-03,81825.0,4.0,16.0,Active
+EMP0497,Rohan Patel,47.0,Male,Sales,Sales Manager,2016-12-25,63011.0,2.0,18.0,Resigned
+EMP0355,Nikhil Gupta,34.0,Male,HR,Recruiter,2018-12-28,72446.0,4.0,7.0,Active
+EMP0024,Aarav Singh,43.0,Other,Marketing,Marketing Executive,2016-07-15,53421.0,1.0,0.0,Resigned
+EMP0232,Rohan Menon,999.0,Female,IT,Software Engineer,2024-05-09,71180.0,2.0,2.0,Active
+EMP0266,Vikram Reddy,28.0,Female,Finance,Accountant,2015-12-07,108402.0,2.0,8.0,Resigned
+EMP0209,Ananya Rao,49.0,Male,Marketing,Marketing Manager,2019-07-27,69649.0,4.0,17.0,Resigned
+EMP0006,Kavya Nair,46.0,Male,Operations,Operations Executive,2024-01-19,91815.0,3.0,8.0,Active
+EMP0117,Arjun Rao,24.0,Other,marketing,SEO Analyst,2016-03-04,28651.0,3.0,4.0,Resigned
+EMP0046,Divya Patel,33.0,Male,IT,QA Engineer,2021-05-16,92004.0,1.0,13.0,Resigned
+EMP0395,Ananya Gupta,54.0,Male,IT,QA Engineer,2022-07-02,65697.0,3.0,19.0,Active
+EMP0017,Aditya Iyer,58.0,Female,Finance,Accountant,2016-10-07,128583.0,4.0,9.0,Resigned
+EMP0473,Priya Kumar,46.0,Other,Finance,Financial Analyst,2025-07-31,37220.0,4.0,15.0,Active
+EMP0462,Pooja Sharma,24.0,Female,Operations,Operations Manager,2016-09-08,61407.0,3.0,4.0,Resigned
+EMP0004,Aarav Das,52.0,Female,HR,HR Manager,2016-05-29,129488.0,3.0,10.0,Resigned
+EMP0228,Rahul Rao,,Male,Operations,Team Lead,2019-01-13,117190.0,3.0,3.0,Active
+EMP0483,Vikram Gupta,42.0,Other,Finance,Finance Manager,2025-03-29,99000.0,2.0,1.0,Active
+EMP0061,Aarav Singh,,Other,Marketing,SEO Analyst,2015-02-09,136709.0,3.0,15.0,Active
+EMP0111,  meera sharma  ,53.0,Male,Sales,Sales Manager,2024-02-10,62703.0,5.0,8.0,Resigned
+EMP0325,Kavya Iyer,31.0,Other,Marketing,Marketing Executive,2025-03-02,24122.0,3.0,0.0,Active
+EMP0298,Ishita Sharma,55.0,Male,Sales,Sales Executive,2015-01-05,36220.0,3.0,,Resigned
+EMP0030,Divya Sharma,55.0,Female,Finance,Finance Manager,2017-07-28,127175.0,1.0,0.0,Active
+EMP0193,Karthik Rao,27.0,Male,Sales,Account Manager,2024-03-29,,5.0,7.0,Active
+EMP0465,Vikram Reddy,24.0,Female,Marketing,Marketing Manager,2018-09-20,105489.0,4.0,0.0,Resigned
+EMP0027,Ananya Verma,43.0,Other,Marketing,SEO Analyst,2015-12-30,93579.0,4.0,11.0,Active
+EMP0008,Karthik Joshi,23.0,Female,Finance,Finance Manager,2024-02-08,57425.0,4.0,3.0,Resigned
+EMP0463,Aarav Das,32.0,Other,IT,System Administrator,2020-08-11,28759.0,2.0,1.0,Resigned
+EMP0109,Vikram Menon,49.0,Other,Sales,Sales Executive,2017-02-21,44354.0,5.0,1.0,Resigned
+EMP0038,Pooja Reddy,38.0,Other,Finance,Accountant,2019-03-11,52562.0,2.0,3.0,Resigned
+EMP0158,Rohan Menon,44.0,Male,Sales,Sales Executive,2022-07-19,91697.0,1.0,0.0,Active
+EMP0477,Vikram Joshi,28.0,Other,Operations,Operations Manager,2025-02-05,72293.0,1.0,8.0,Active
+EMP0119,Aarav Iyer,53.0,Other,Marketing,Marketing Manager,2017-08-21,147386.0,2.0,18.0,Resigned
+EMP0115,Priya Joshi,58.0,Female,Operations,Operations Executive,2018-02-08,28304.0,1.0,8.0,Active
+EMP0176,Sneha Pillai,41.0,Male,IT,QA Engineer,2023-03-14,92178.0,4.0,11.0,Active
+EMP0195,Ishita Menon,32.0,Male,Sales,Account Manager,2020-04-01,82689.0,1.0,8.0,RESIGNED
+EMP0319,Nikhil Gupta,50.0,Male,Operations,Operations Executive,2019-03-21,24436.0,4.0,7.0,Resigned
+EMP0145,Vikram Joshi,26.0,Other,HR,Recruiter,2024-04-18,37326.0,4.0,6.0,Active
+EMP0377,Ananya Gupta,36.0,Other,Operations,Team Lead,2016-12-15,130350.0,4.0,5.0,Active
+EMP0430,Divya Rao,38.0,Male,HR,HR Executive,2025-04-18,130456.0,5.0,3.0,Resigned
+EMP0205,Vikram Joshi,23.0,Other,HR,Recruiter,2024-07-21,129775.0,5.0,1.0,Resigned
+EMP0322,Sneha Nair,56.0,Female,Marketing,Marketing Executive,2021-07-14,52244.0,1.0,3.0,Resigned
+EMP0363,Arjun Menon,30.0,Male,HR,HR Executive,2022-05-30,85425.0,5.0,10.0,Active
+EMP0455,Rohan Iyer,33.0,Male,Sales,Account Manager,2018-04-08,81035.0,1.0,6.0,Resigned
+EMP0142,Aarav Menon,43.0,Male,IT,QA Engineer,2021-04-19,82919.0,3.0,0.0,Resigned
+EMP0495,Aditya Joshi,56.0,Male,Marketing,SEO Analyst,2019-07-25,48494.0,1.0,2.0,Resigned
+EMP0068,Vikram Das,53.0,Female,Operations,Team Lead,2018-06-28,47950.0,5.0,20.0,Active
+EMP0262,Ishita Kumar,47.0,Male,Operations,Operations Executive,2017-08-12,75120.0,5.0,,Active
+EMP0169,Pooja Kumar,32.0,Female,Sales,Account Manager,31/02/2022,26628.0,1.0,12.0,Active
+EMP0101,Rahul Patel,25.0,Female,Marketing,Marketing Executive,2025-08-03,133039.0,2.0,5.0,Resigned
+EMP0384,Rohan Singh,41.0,Male,Marketing,Marketing Manager,2020-05-25,79800.0,3.0,5.0,Resigned
+EMP0246,Ishita Sharma,59.0,Female,Finance,Accountant,2025-10-31,41713.0,2.0,2.0,Resigned
+EMP0194,Sneha Singh,44.0,Other,Sales,Sales Executive,2018-06-27,139819.0,1.0,12.0,Active
+EMP0256,Rohan Kumar,49.0,Female,Finance,Financial Analyst,2023-07-06,23039.0,5.0,13.0,Resigned
+EMP0110,Aarav Kumar,23.0,Other,Marketing,SEO Analyst,2021-07-03,88047.0,4.0,3.0,Active
+EMP0488,Aarav Iyer,43.0,Male,Sales,Sales Manager,2022-06-11,130069.0,1.0,13.0,Active
+EMP0146,Ananya Das,25.0,Male,HR,HR Manager,2015-12-19,84489.0,4.0,5.0,Active
+EMP0093,Aditya Rao,49.0,Male,Operations,Operations Executive,"Mar 28, 2023",75647.0,1.0,2.0,ACTIVE
+EMP0153,Divya Iyer,28.0,Other,IT,Data Analyst,2025-06-10,141826.0,2.0,8.0,Resigned
+EMP0229,Divya Menon,56.0,Female,sales,Account Manager,2025-03-31,130094.0,2.0,7.0,Resigned
+EMP0417,Ananya Sharma,54.0,Other,Marketing,Marketing Manager,2018-07-29,107439.0,1.0,1.0,Active
+EMP0084,Kavya Nair,48.0,Male,Operations,Operations Manager,2016-05-04,59956.0,3.0,20.0,Resigned
+EMP0273,Rahul Menon,24.0,Other,IT,QA Engineer,2018-11-10,47853.0,3.0,1.0,Resigned
+EMP0166,Aarav Singh,24.0,Other,Marketing,SEO Analyst,2024-11-13,132521.0,1.0,4.0,Resigned
+EMP0164,Aditya Verma,54.0,Other,Operations,Operations Executive,2016-03-03,107216.0,5.0,0.0,Resigned
+EMP0200,Pooja Verma,46.0,Male,Marketing,Marketing Executive,2018-12-20,145107.0,3.0,11.0,Resigned
+EMP0238,Rahul Verma,33.0,Female,IT,Software Engineer,2021-08-01,94515.0,1.0,2.0,Resigned
+EMP0075,Ishita Iyer,34.0,Female,Sales,Sales Executive,2019-07-07,69828.0,5.0,13.0,Active
+EMP0315,Priya Joshi,24.0,Female,HR,HR Executive,2023-01-28,126085.0,1.0,4.0,Resigned
+EMP0223,Arjun Menon,46.0,Female,marketing,Marketing Executive,2017-02-12,59383.0,1.0,4.0,Resigned
+EMP0480,Karthik Joshi,47.0,Male,,QA Engineer,2018-03-07,54245.0,4.0,19.0,Active
+EMP0120,Arjun Kumar,53.0,Other,Sales,Account Manager,2023-07-29,102361.0,4.0,12.0,Active
+EMP0287,Ananya Das,39.0,Other,Finance,Finance Manager,,93958.0,2.0,3.0,
+EMP0305,Nikhil Kumar,55.0,Female,Sales,Sales Manager,2017-02-07,41258.0,4.0,14.0,Active
+EMP0425,Sneha Gupta,51.0,Female,IT,Data Analyst,2021-05-29,100088.0,4.0,20.0,Resigned
+EMP0361,Meera Rao,23.0,Other,HR,Recruiter,2020-01-01,55208.0,,3.0,Resigned
+EMP0408,Rohan Reddy,54.0,Female,Sales,Sales Manager,2015-06-11,148461.0,3.0,12.0,Resigned
+EMP0235,Nikhil Reddy,46.0,Male,Sales,Sales Manager,2019-04-23,44721.0,1.0,13.0,Resigned
+EMP0381,Aarav Rao,42.0,Male,HR,Recruiter,2022-12-02,53796.0,2.0,11.0,Active
+EMP0479,Rohan Menon,39.0,Other,IT,QA Engineer,2021-10-15,50262.0,3.0,4.0,Resigned
+EMP0391,Rahul Nair,57.0,Male,Finance,Finance Manager,2015-10-16,81522.0,5.0,12.0,Resigned
+EMP0279,Priya Joshi,33.0,Other,Operations,Operations Manager,2025-10-28,117017.0,2.0,11.0,Resigned
+EMP0037,Priya Verma,58.0,Male,IT,Software Engineer,2020-06-21,111129.0,3.0,3.0,Active
+EMP0197,Ananya Reddy,44.0,Male,Sales,Account Manager,2021-01-06,104938.0,3.0,14.0,Resigned
+EMP0140,Aarav Pillai,31.0,Other,Finance,Accountant,2021-06-28,28418.0,1.0,11.0,Resigned
+EMP0372,Priya Patel,55.0,Other,IT,System Administrator,2021-06-05,89076.0,4.0,7.0,Resigned
+EMP0254,Sneha Sharma,22.0,Female,Marketing,SEO Analyst,2019-02-06,144004.0,1.0,1.0,Active
+EMP0290,Nikhil Sharma,22.0,Male,Operations,Team Lead,2025-07-23,116624.0,1.0,2.0,Active
+EMP0291,Sneha Joshi,32.0,Other,Sales,Sales Manager,2015-07-25,53496.0,6.0,0.0,Active
+EMP0060,Nikhil Verma,41.0,Other,HR,HR Manager,2019-10-30,58423.0,1.0,17.0,Resigned
+EMP0112,Nikhil Nair,41.0,Male,HR,Recruiter,16/08/2024,123460.0,5.0,15.0,Resigned
+EMP0090,Rohan Kumar,47.0,Female,Finance,Finance Manager,2025-07-06,88691.0,2.0,6.0,Resigned
+EMP0269,Rohan Verma,42.0,Other,Operations,Team Lead,2016-04-24,95584.0,1.0,2.0,Active
+EMP0007,Ananya Kumar,39.0,Male,Finance,Accountant,2016-01-06,92987.0,5.0,4.0,Resigned
+EMP0368,Sneha Kumar,26.0,Male,Marketing,Marketing Manager,2018-05-08,50462.0,3.0,6.0,Resigned
+EMP0352,Kavya Menon,33.0,Other,Marketing,Marketing Executive,2021-09-11,95139.0,3.0,7.0,Resigned
+EMP0393,Karthik Patel,54.0,Female,Marketing,Marketing Manager,2016-07-26,126744.0,5.0,20.0,Active
+EMP0159,Aarav Joshi,24.0,Other,HR,Recruiter,2022-12-13,127651.0,3.0,4.0,Active
+EMP0151,Nikhil Pillai,59.0,Other,Sales,Sales Manager,2015-12-13,141825.0,3.0,3.0,Resigned
+EMP0178,Rohan Verma,50.0,Female,Sales,Account Manager,2017-02-14,24015.0,2.0,1.0,Active
+EMP0422,Sneha Pillai,32.0,Female,Operations,Team Lead,2016-07-11,57909.0,2.0,12.0,Resigned
+EMP0185,Rahul Verma,55.0,Male,Operations,Operations Manager,2019-11-30,40576.0,2.0,12.0,Resigned
+EMP0288,Rohan Joshi,25.0,,Operations,Operations Executive,2022-03-08,62825.0,5.0,5.0,RESIGNED
+EMP0011,Divya Joshi,51.0,Male,IT,Software Engineer,2019-01-02,81740.0,3.0,4.0,Active
+EMP0389,Ananya Menon,27.0,Other,finance,Finance Manager,2024-08-14,25847.0,2.0,5.0,Resigned
+EMP0104,Kavya Gupta,25.0,Other,HR,HR Manager,2015-09-25,82854.0,3.0,5.0,Active
+EMP0082,Rahul Singh,41.0,Male,Sales,Account Manager,2016-08-01,141600.0,1.0,9.0,Resigned
+EMP0039,Pooja Joshi,48.0,Male,HR,HR Executive,2021-09-05,68312.0,5.0,13.0,Active
+EMP0321,Kavya Kumar,33.0,Male,Operations,Operations Manager,2024-02-01,62595.0,1.0,13.0,Active
+EMP0199,Aarav Menon,34.0,Other,Finance,Finance Manager,2017-03-02,77221.0,3.0,11.0,Active
+EMP0263,Aditya Das,41.0,Female,Sales,Sales Manager,2023-07-30,131228.0,,7.0,Resigned
+EMP0147,Aditya Rao,50.0,Male,Marketing,SEO Analyst,2025-02-20,121113.0,2.0,8.0,Resigned
+EMP0401,Sneha Menon,56.0,Other,,Software Engineer,2019-05-17,80657.0,4.0,1.0,Resigned
+EMP0148,Priya Menon,47.0,Other,Finance,Accountant,2018-09-02,116494.0,5.0,15.0,Active
+EMP0313,Nikhil Pillai,32.0,Male,Operations,Operations Manager,2017-09-25,139606.0,3.0,5.0,Active
+EMP0292,Divya Iyer,23.0,Male,Marketing,Marketing Executive,,55772.0,3.0,3.0,Resigned
+EMP0124,Nikhil Pillai,46.0,Female,Finance,Financial Analyst,2017-12-06,29825.0,1.0,5.0,Active
+EMP0376,Sneha Rao,25.0,Female,Operations,Team Lead,2024-11-09,115022.0,1.0,4.0,Resigned
+EMP0097,Kavya Verma,32.0,Other,Sales,Sales Manager,2017-10-03,123993.0,3.0,12.0,Active
+EMP0144,Rahul Gupta,52.0,Male,IT,Software Engineer,2020-05-31,52170.0,3.0,10.0,Active
+EMP0240,Ananya Gupta,46.0,Male,Operations,Operations Manager,2025-10-19,124754.0,4.0,14.0,Resigned
+EMP0278,Ishita Iyer,30.0,Male,Finance,Financial Analyst,2018-07-31,136032.0,5.0,10.0,Resigned
+EMP0098,Pooja Rao,30.0,Male,Operations,Operations Executive,2020-11-02,119939.0,4.0,7.0,Resigned
+EMP0357,Vikram Joshi,22.0,Male,Sales,Account Manager,2015-04-06,144227.0,4.0,2.0,Active
+EMP0123,Kavya Verma,54.0,Male,IT,Software Engineer,2023-08-17,71291.0,4.0,9.0,Resigned
+EMP0184,Karthik Nair,39.0,Other,Sales,Account Manager,2023-08-17,54573.0,4.0,11.0,Resigned
+EMP0203,Priya Menon,,Male,Sales,Account Manager,2017-09-15,62250.0,3.0,11.0,Active
+EMP0247,Vikram Pillai,53.0,Other,IT,Software Engineer,2025-09-03,117998.0,4.0,15.0,Active
+EMP0312,Priya Nair,27.0,Other,HR,Recruiter,2023-07-03,0.0,5.0,7.0,Active
+EMP0415,Arjun Joshi,28.0,Female,marketing,Marketing Manager,2019-06-07,65822.0,4.0,8.0,Active
+EMP0358,Divya Rao,30.0,Female,Finance,Financial Analyst,2016-02-02,82529.0,4.0,4.0,Resigned
+EMP0306,Divya Pillai,22.0,Female,Operations,Team Lead,2016-07-09,24631.0,5.0,2.0,Resigned
+EMP0404,Nikhil Singh,33.0,Male,HR,HR Manager,27/12/2022,114105.0,3.0,8.0,Active
+EMP0383,Priya Pillai,23.0,Female,Operations,Operations Manager,2015-01-13,121502.0,2.0,3.0,Active
+EMP0126,Karthik Nair,30.0,Female,Sales,Sales Executive,2019-01-16,86647.0,2.0,7.0,Resigned
+EMP0489,Divya Menon,35.0,Other,Operations,Operations Executive,2015-02-07,49171.0,3.0,0.0,Resigned
+EMP0224,Aarav Iyer,40.0,Female,HR,HR Executive,2021-06-14,,3.0,-2.0,Resigned
+EMP0427,Vikram Singh,,Male,Operations,Operations Executive,2020-09-18,73158.0,3.0,20.0,Active
+EMP0220,Karthik Reddy,24.0,Female,Sales,Sales Manager,,27277.0,3.0,4.0,Active
+EMP0130,Karthik Das,34.0,Female,Marketing,Marketing Manager,2020-11-21,144944.0,5.0,9.0,Active
+EMP0429,Aarav Iyer,49.0,Male,IT,QA Engineer,2025-08-03,100109.0,2.0,18.0,Resigned
+EMP0485,Sneha Rao,31.0,Male,IT,System Administrator,2016-02-22,127807.0,,11.0,Active
+EMP0335,Ananya Patel,51.0,Female,HR,Recruiter,2017-12-11,119078.0,4.0,,Active
+EMP0385,Meera Rao,36.0,Other,Finance,Financial Analyst,2024-01-30,77624.0,2.0,11.0,Resigned
+EMP0410,Aarav Iyer,60.0,Other,Marketing,SEO Analyst,2020-11-05,118123.0,4.0,9.0,Active
+EMP0362,Pooja Sharma,22.0,Female,Finance,Financial Analyst,2020-04-18,33499.0,5.0,0.0,Resigned
+EMP0300,Aarav Nair,38.0,Female,HR,HR Manager,2023-08-03,81805.0,5.0,11.0,Resigned
+EMP0295,Pooja Verma,56.0,Male,IT,Software Engineer,2019-12-11,48498.0,5.0,14.0,Active
+EMP0374,Rohan Patel,37.0,Male,Finance,Finance Manager,2023-05-12,25860.0,4.0,2.0,Resigned
+EMP0347,Sneha Verma,52.0,Female,Finance,Financial Analyst,2022-09-11,132794.0,5.0,18.0,Active
+EMP0113,Karthik Verma,42.0,Female,Sales,Sales Manager,2020-06-04,45231.0,5.0,0.0,Active
+EMP0180,Pooja Pillai,45.0,Male,Operations,Team Lead,2015-08-07,30985.0,4.0,10.0,Active
+EMP0478,Ishita Sharma,56.0,Female,Marketing,SEO Analyst,2025-09-24,144331.0,5.0,20.0,Active
+EMP0353,Sneha Singh,36.0,Male,Operations,Team Lead,2015-02-10,99027.0,3.0,8.0,Active
+EMP0337,Rahul Das,58.0,Other,Operations,Team Lead,2015-05-22,123892.0,2.0,0.0,Resigned
+EMP0492,Pooja Joshi,40.0,Female,Finance,Financial Analyst,2025-04-17,82757.0,1.0,17.0,Resigned
+EMP0405,Rohan Joshi,33.0,Male,IT,Data Analyst,2022-03-29,98761.0,1.0,13.0,Active
+EMP0234,Kavya Kumar,25.0,Other,Sales,Sales Executive,2019-05-21,149771.0,5.0,0.0,Active
+EMP0457,Pooja Patel,51.0,Other,Operations,Operations Manager,2018-07-24,122796.0,4.0,7.0,Active
+EMP0318,Ananya Joshi,33.0,Male,Finance,Financial Analyst,2015-11-10,132321.0,1.0,13.0,Resigned
+EMP0165,Rohan Iyer,21.0,Male,it,Software Engineer,2016-07-02,105216.0,4.0,1.0,Resigned
+EMP0137,Ananya Pillai,49.0,Other,Finance,Finance Manager,2025-07-24,144737.0,1.0,2.0,Active
+EMP0198,Sneha Pillai,47.0,,,Marketing Executive,2018-06-24,53524.0,4.0,12.0,Resigned
+EMP0259,Aarav Rao,150.0,Female,Sales,Sales Manager,2019-11-18,22576.0,5.0,10.0,Resigned
+EMP0233,Rohan Gupta,44.0,,Finance,Finance Manager,2024-04-30,90021.0,3.0,10.0,Resigned
+EMP0116,Vikram Reddy,35.0,Female,IT,QA Engineer,2020-10-05,136374.0,1.0,15.0,Active
+EMP0121,Sneha Verma,45.0,Other,IT,Software Engineer,2023-02-17,39222.0,5.0,16.0,Active
+EMP0356,Vikram Nair,26.0,Other,Finance,Financial Analyst,2016-10-16,61398.0,4.0,6.0,Resigned
+EMP0225,Ananya Singh,21.0,Female,HR,HR Executive,2017-12-16,53189.0,5.0,1.0,Active
+EMP0411,Ananya Rao,27.0,Male,IT,Data Analyst,2018-12-22,143285.0,4.0,6.0,Resigned
+EMP0439,Aditya Joshi,35.0,Other,Operations,Team Lead,2018-02-24,50013.0,4.0,8.0,Resigned
+EMP0128,Aarav Rao,48.0,Male,Finance,Accountant,2018-04-07,123473.0,5.0,4.0,Resigned
+EMP0286,Arjun Reddy,53.0,Female,Sales,Sales Executive,2024-12-05,56177.0,4.0,14.0,Active
+EMP0433,Priya Reddy,53.0,Other,Sales,Sales Executive,2019-06-07,138822.0,5.0,5.0,Resigned
+EMP0108,Rohan Singh,27.0,Other,Sales,Sales Manager,2016-04-09,91156.0,1.0,7.0,Active
+EMP0378,Pooja Iyer,28.0,Other,Marketing,Marketing Manager,2019-07-20,29869.0,3.0,8.0,Active
+EMP0332,Ananya Sharma,30.0,Other,HR,HR Executive,2024-08-12,129396.0,2.0,10.0,Resigned
+EMP0134,Ishita Rao,48.0,Other,Finance,Finance Manager,2024-06-20,139625.0,1.0,10.0,Resigned
+EMP0371,Arjun Menon,24.0,Other,HR,Recruiter,2019-12-31,42520.0,1.0,4.0,Active
+EMP0045,Ananya Sharma,26.0,Other,Marketing,Marketing Manager,2022-09-29,47902.0,4.0,6.0,Active
+EMP0471,Rohan Menon,42.0,Female,Sales,Account Manager,2022-11-10,81479.0,2.0,15.0,Active
+EMP0066,Vikram Singh,30.0,Male,Finance,Accountant,2015-05-31,40081.0,3.0,4.0,Resigned
+EMP0284,Rahul Singh,52.0,Other,HR,Recruiter,2019-10-28,132204.0,3.0,13.0,Resigned
+EMP0086,Meera Menon,28.0,Other,Operations,Team Lead,2023-11-05,25212.0,4.0,8.0,Resigned
+EMP0243,Ishita Verma,45.0,Other,,System Administrator,2020-01-26,132951.0,1.0,16.0,Active
+EMP0187,Sneha Reddy,42.0,Other,hr,HR Executive,2017-10-31,105102.0,,14.0,RESIGNED
+EMP0392,Pooja Reddy,37.0,Female,Operations,Operations Manager,2020-11-07,106537.0,1.0,11.0,Resigned
+EMP0160,Pooja Das,32.0,Other,HR,Recruiter,2020-01-17,62370.0,3.0,12.0,Resigned
+EMP0013,Ishita Reddy,57.0,Other,Finance,Financial Analyst,2019-01-13,145842.0,3.0,15.0,Active
+EMP0036,Rahul Pillai,39.0,Other,IT,Software Engineer,2016-10-09,137280.0,3.0,15.0,Active
+EMP0029,Rohan Rao,60.0,Female,Marketing,Marketing Executive,2018-01-16,74292.0,5.0,4.0,Resigned
+EMP0171,Divya Verma,60.0,Female,IT,QA Engineer,2025-08-06,52534.0,2.0,16.0,Active
+EMP0143,Rohan Patel,48.0,Female,,Sales Manager,2023-01-03,119782.0,5.0,10.0,Resigned
+EMP0407,Aditya Singh,43.0,Female,IT,Data Analyst,2015-12-31,108796.0,5.0,3.0,Active
+EMP0301,Vikram Sharma,42.0,Male,HR,Recruiter,2017-07-09,63279.0,3.0,5.0,Active
+EMP0222,Rohan Reddy,28.0,Female,IT,Data Analyst,2024-12-23,142413.0,1.0,5.0,Active
+EMP0096,Vikram Joshi,52.0,Male,Sales,Account Manager,2015-03-13,106936.0,1.0,17.0,Resigned
+EMP0052,Rahul Verma,26.0,Female,Marketing,Marketing Executive,2016-02-20,44423.0,3.0,6.0,Active
+EMP0241,Priya Iyer,56.0,Other,Operations,Team Lead,2025-10-31,119464.0,4.0,10.0,Resigned
+EMP0399,Priya Patel,42.0,Male,Marketing,Marketing Executive,2018-02-27,103794.0,4.0,9.0,Active
+EMP0387,Sneha Reddy,24.0,Male,Finance,Financial Analyst,2024-03-06,144011.0,1.0,4.0,Active
+EMP0179,Aditya Reddy,24.0,Male,Marketing,Marketing Executive,,147467.0,4.0,4.0,Resigned
+EMP0042,Aditya Pillai,31.0,Male,IT,Software Engineer,2025-08-30,55731.0,4.0,11.0,Active
+EMP0445,Karthik Gupta,58.0,Other,IT,Software Engineer,2015-04-17,76118.0,3.0,3.0,Active
+EMP0396,  vikram sharma  ,23.0,Other,Operations,Operations Executive,2018-10-07,29308.0,4.0,3.0,Resigned
+EMP0207,  nikhil kumar  ,40.0,Female,IT,Data Analyst,2023-01-15,62178.0,1.0,3.0,Resigned
+EMP0283,Rahul Iyer,23.0,Other,HR,Recruiter,2017-10-03,,3.0,3.0,Resigned
+EMP0255,Arjun Iyer,35.0,Female,IT,Data Analyst,2025-04-01,108439.0,4.0,2.0,Resigned
+EMP0421,Kavya Rao,57.0,Other,Marketing,Marketing Executive,2016-11-22,38558.0,5.0,14.0,Resigned
+EMP0005,Nikhil Menon,41.0,Male,HR,HR Executive,2017-01-03,140626.0,4.0,7.0,Active
+EMP0257,Vikram Gupta,50.0,Other,HR,HR Manager,2019-04-30,124512.0,2.0,15.0,Active
+EMP0458,Priya Verma,54.0,,Marketing,Marketing Manager,2024-01-13,141871.0,3.0,19.0,Active
+EMP0101,Rahul Patel,25.0,Female,Marketing,Marketing Executive,2025-08-03,133039.0,2.0,5.0,Resigned
+EMP0227,Priya Patel,37.0,Other,Finance,Financial Analyst,2023-09-28,119652.0,4.0,14.0,Active
+EMP0351,Priya Singh,58.0,Other,IT,System Administrator,2021-12-01,72513.0,4.0,18.0,Active
+EMP0214,Priya Iyer,36.0,Male,IT,Software Engineer,2022-01-19,64704.0,1.0,16.0,Active
+EMP0437,Sneha Iyer,48.0,Female,Sales,Account Manager,2021-09-01,104537.0,4.0,5.0,Active
+EMP0172,Vikram Rao,54.0,Other,Operations,Team Lead,2015-08-18,107649.0,5.0,5.0,Resigned
+EMP0099,Pooja Singh,58.0,Female,Marketing,SEO Analyst,"Apr 15, 2023",99198.0,2.0,18.0,Resigned
+EMP0293,Nikhil Rao,52.0,Male,,Team Lead,2015-07-10,28522.0,5.0,6.0,RESIGNED
+EMP0216,Vikram Gupta,27.0,Other,Marketing,Marketing Executive,2016-10-28,75472.0,5.0,7.0,Resigned
+EMP0062,Karthik Kumar,26.0,Female,HR,HR Manager,2021-02-04,62408.0,1.0,6.0,Active
+EMP0048,Karthik Joshi,49.0,Male,Sales,Sales Manager,03/10/2019,61509.0,4.0,13.0,Resigned
+EMP0033,Arjun Pillai,60.0,Male,HR,Recruiter,2019-07-03,74017.0,3.0,13.0,Resigned
+EMP0268,Pooja Rao,60.0,Other,HR,HR Manager,2018-04-05,121237.0,3.0,13.0,Resigned
+EMP0328,Rahul Reddy,42.0,Other,HR,Recruiter,2021-11-03,45341.0,2.0,3.0,Resigned
+EMP0201,Arjun Menon,53.0,Male,HR,HR Manager,2021-02-21,135460.0,1.0,15.0,Active
+EMP0456,Meera Pillai,37.0,Male,Sales,Sales Executive,2015-07-26,69198.0,4.0,4.0,Active
+EMP0028,Ishita Joshi,33.0,Female,HR,HR Manager,2015-05-04,66480.0,3.0,12.0,Active
+EMP0398,Sneha Singh,52.0,Female,Finance,Accountant,2017-05-01,48962.0,5.0,17.0,Active
+EMP0231,Ananya Rao,35.0,Other,Operations,Team Lead,2019-09-28,,10.0,10.0,Active
+EMP0261,Aditya Sharma,51.0,Male,,Data Analyst,2022-09-12,136642.0,4.0,8.0,Resigned
+EMP0379,Priya Menon,28.0,Male,Operations,Operations Executive,2024-09-01,112912.0,1.0,5.0,Resigned
+EMP0289,Meera Patel,52.0,Other,HR,HR Manager,2025-04-13,77420.0,1.0,10.0,Active
+EMP0163,Rohan Gupta,22.0,Other,hr,Recruiter,2022-07-13,,4.0,2.0,Resigned
+EMP0434,Divya Das,57.0,Female,Sales,Sales Executive,2024-04-11,141820.0,5.0,6.0,Active
+EMP0139,Arjun Iyer,60.0,Female,IT,System Administrator,2025-03-31,143092.0,1.0,16.0,Active
+EMP0063,  sneha menon  ,47.0,Female,Finance,Finance Manager,2016-04-22,57998.0,2.0,14.0,Resigned
+EMP0136,Karthik Reddy,50.0,Female,Finance,Finance Manager,2015-12-06,88973.0,5.0,12.0,Active
+EMP0129,Ishita Joshi,47.0,Male,HR,Recruiter,2024-05-25,83557.0,4.0,19.0,Resigned
+EMP0487,Aarav Kumar,26.0,Male,IT,Software Engineer,2016-10-14,62288.0,3.0,6.0,Resigned
+EMP0009,Ananya Gupta,27.0,Female,Marketing,Marketing Manager,2022-09-15,67379.0,1.0,7.0,Resigned
+EMP0327,Vikram Verma,43.0,Other,IT,QA Engineer,2016-01-02,134689.0,3.0,18.0,Active
+EMP0474,Rohan Sharma,24.0,Female,,HR Manager,2016-12-09,42772.0,1.0,4.0,Active
+EMP0065,Kavya Verma,33.0,Male,IT,Software Engineer,2021-10-05,139250.0,5.0,2.0,Active
+EMP0301,Vikram Sharma,42.0,Male,HR,Recruiter,2017-07-09,63279.0,3.0,5.0,Active
+EMP0015,Aditya Iyer,52.0,Other,Sales,Account Manager,2020-02-04,38630.0,4.0,3.0,Active
+EMP0157,Pooja Rao,56.0,Female,Marketing,Marketing Manager,2016-05-08,37606.0,3.0,13.0,Active
+EMP0041,Priya Singh,35.0,Other,Operations,Operations Manager,2020-06-12,111563.0,3.0,15.0,Active
+EMP0380,Divya Sharma,55.0,Other,HR,HR Manager,2024-08-15,117626.0,2.0,12.0,Active
+EMP0470,Aarav Pillai,31.0,Female,Operations,Operations Executive,2023-04-11,47788.0,3.0,6.0,Resigned
+EMP0412,Sneha Pillai,35.0,Female,Operations,Operations Manager,2023-02-15,72460.0,3.0,15.0,Resigned
+EMP0217,Kavya Iyer,0.0,Female,Marketing,Marketing Manager,2025-07-16,93164.0,2.0,20.0,Resigned
+EMP0280,Rohan Kumar,44.0,Other,it,QA Engineer,2022-03-10,25201.0,2.0,13.0,Resigned
+EMP0482,Sneha Joshi,54.0,Female,IT,Software Engineer,2022-10-25,,1.0,7.0,Active
+EMP0440,Vikram Iyer,53.0,Male,Sales,Sales Executive,2024-06-19,95085.0,1.0,6.0,Resigned
+EMP0338,Meera Joshi,41.0,Male,HR,HR Manager,2019-06-28,142253.0,1.0,8.0,Active
+EMP0237,Karthik Nair,45.0,Female,Finance,Finance Manager,2022-08-07,79370.0,3.0,19.0,Resigned
+EMP0208,Ishita Kumar,50.0,Male,Marketing,Marketing Executive,not available,77894.0,5.0,18.0,Resigned
+EMP0213,Sneha Singh,51.0,Male,Operations,Operations Executive,2016-08-01,112292.0,4.0,14.0,Active
+EMP0296,Rahul Joshi,33.0,Female,Finance,Financial Analyst,2019-05-03,51510.0,3.0,10.0,Resigned
+EMP0500,Meera Singh,29.0,Other,Marketing,Marketing Executive,2024-10-09,26136.0,5.0,9.0,Resigned
+EMP0252,Karthik Reddy,24.0,Other,Sales,Sales Executive,2021-02-09,91173.0,5.0,4.0,Resigned
+EMP0499,Aditya Nair,34.0,Female,Finance,Finance Manager,2025-03-23,100142.0,3.0,5.0,Active
+EMP0468,Rahul Singh,42.0,Other,Finance,Accountant,2024-01-05,27561.0,1.0,9.0,
+EMP0304,Divya Iyer,58.0,Female,Finance,Accountant,2015-07-15,85330.0,3.0,10.0,Active
+EMP0351,Priya Singh,58.0,Other,IT,System Administrator,2021-12-01,72513.0,4.0,18.0,Active
+EMP0270,Rahul Rao,60.0,Male,Sales,Account Manager,2022-09-17,116042.0,3.0,17.0,Resigned
+EMP0202,Ananya Singh,57.0,Other,Operations,Operations Executive,"Jul 16, 2020",115874.0,3.0,17.0,Resigned
+EMP0162,Kavya Nair,52.0,Male,Finance,Finance Manager,2016-03-20,72038.0,5.0,11.0,Active
+EMP0044,Karthik Rao,31.0,,HR,HR Executive,2016-01-23,79219.0,5.0,1.0,Resigned
+EMP0218,Nikhil Rao,54.0,Female,HR,Recruiter,2025-11-23,105321.0,1.0,16.0,Active
+EMP0402,Nikhil Singh,26.0,Other,Finance,Finance Manager,2016-09-04,122818.0,4.0,6.0,Resigned
+EMP0191,Meera Patel,24.0,Female,Marketing,Marketing Executive,2021-10-05,76772.0,4.0,4.0,Resigned
+EMP0310,Aarav Nair,44.0,Female,Finance,Financial Analyst,2024-05-06,85230.0,1.0,14.0,Active
+EMP0260,Aditya Pillai,41.0,Other,Marketing,SEO Analyst,2022-06-14,89918.0,1.0,,Resigned
+EMP0106,Kavya Das,33.0,Other,Sales,Account Manager,2016-08-01,139155.0,5.0,13.0,Active
+EMP0054,Priya Menon,44.0,Female,Marketing,SEO Analyst,2018-10-25,100394.0,3.0,9.0,Resigned
+EMP0390,Ishita Joshi,25.0,Female,Sales,Sales Manager,2025-01-31,22212.0,2.0,3.0,Active
+EMP0002,Vikram Pillai,55.0,Female,HR,HR Manager,2022-09-03,47788.0,1.0,1.0,Active
+EMP0451,Pooja Joshi,41.0,Male,IT,Data Analyst,2017-09-06,86098.0,2.0,11.0,Resigned
+EMP0493,Pooja Menon,34.0,Other,HR,HR Executive,2020-03-19,96979.0,3.0,4.0,Resigned
+EMP0050,Priya Pillai,24.0,Male,IT,Software Engineer,2019-07-29,122722.0,1.0,4.0,Active
+EMP0420,Nikhil Joshi,52.0,Female,Marketing,SEO Analyst,2024-06-20,118160.0,2.0,19.0,Active
+EMP0081,Kavya Sharma,60.0,Other,IT,Data Analyst,2018-07-11,146394.0,3.0,16.0,Resigned
+EMP0206,Karthik Verma,23.0,Male,HR,Recruiter,2018-02-01,94358.0,2.0,1.0,Resigned
+EMP0035,Aarav Menon,25.0,Other,Finance,Accountant,2023-06-28,114462.0,4.0,1.0,Active
+EMP0431,Ananya Sharma,34.0,Other,HR,Recruiter,2024-06-03,91702.0,4.0,6.0,Active
+EMP0264,Rohan Reddy,32.0,Male,Operations,Operations Executive,2021-06-29,79468.0,2.0,12.0,Active
+EMP0428,Aditya Das,48.0,Female,Marketing,Marketing Manager,,91023.0,3.0,11.0,Active
+EMP0367,Priya Menon,35.0,Other,Sales,Sales Executive,2021-06-23,31193.0,3.0,15.0,Resigned
+EMP0092,Rahul Rao,43.0,Male,Sales,Account Manager,22/12/2021,129622.0,1.0,3.0,Active
+EMP0340,Ishita Das,48.0,Other,IT,System Administrator,2016-08-23,68035.0,5.0,9.0,Resigned
+EMP0484,Aditya Nair,40.0,Male,Operations,Operations Executive,2017-11-11,58914.0,3.0,13.0,Active
+EMP0053,Divya Gupta,,Female,Operations,Operations Manager,2018-04-20,140416.0,5.0,,Active
+EMP0346,Meera Patel,52.0,Male,Finance,Finance Manager,2021-04-08,78881.0,1.0,19.0,Active
+EMP0265,Ananya Das,25.0,Other,Marketing,Marketing Executive,2021-01-17,135480.0,5.0,5.0,Resigned
+EMP0242,Arjun Patel,57.0,Other,IT,QA Engineer,05/12/2022,58445.0,5.0,10.0,Active
+EMP0014,Meera Das,34.0,Other,Marketing,Marketing Executive,2019-01-28,31772.0,3.0,14.0,Active
+EMP0316,Aditya Verma,33.0,Other,Finance,Financial Analyst,2023-10-17,36459.0,4.0,11.0,Resigned
+EMP0089,Pooja Joshi,59.0,Other,Marketing,Marketing Executive,2016-06-15,84539.0,3.0,6.0,Active
+EMP0388,Pooja Nair,27.0,Male,Operations,Team Lead,2021-02-05,144856.0,2.0,7.0,Resigned
+EMP0274,Priya Rao,21.0,Other,Marketing,Marketing Manager,2019-12-27,145283.0,4.0,1.0,Active
+EMP0167,Arjun Das,30.0,Male,IT,QA Engineer,2019-12-27,40306.0,5.0,5.0,Resigned
+EMP0329,Priya Menon,49.0,Female,Sales,Account Manager,2019-12-02,98105.0,1.0,1.0,Resigned
+EMP0051,Pooja Das,28.0,Other,Marketing,Marketing Executive,2017-01-26,64222.0,4.0,8.0,ACTIVE
+EMP0135,Rohan Nair,59.0,Other,Sales,Sales Manager,2021-12-31,,4.0,12.0,Resigned
+EMP0307,Ishita Reddy,24.0,Other,IT,QA Engineer,2025-04-06,46105.0,5.0,0.0,Active
+EMP0491,Rahul Patel,54.0,Male,HR,Recruiter,2016-01-17,82154.0,5.0,18.0,Resigned
+EMP0320,Pooja Nair,27.0,Other,Operations,Team Lead,2022-12-23,130191.0,4.0,7.0,Active
+EMP0244,Divya Joshi,25.0,Male,Finance,Finance Manager,2023-01-21,125580.0,3.0,5.0,Active
+EMP0055,Arjun Singh,32.0,Other,Finance,Financial Analyst,2016-08-31,144696.0,3.0,0.0,Active
+EMP0364,Pooja Menon,25.0,Other,Finance,Finance Manager,2017-10-11,39333.0,2.0,4.0,Resigned
+EMP0051,Pooja Das,28.0,Other,Marketing,Marketing Executive,2017-01-26,64222.0,4.0,8.0,ACTIVE
+EMP0466,Karthik Joshi,53.0,Male,Finance,Accountant,2016-11-06,25372.0,1.0,7.0,Resigned
+EMP0175,Karthik Joshi,39.0,Male,IT,System Administrator,2016-04-01,37990.0,4.0,4.0,Resigned
+EMP0446,Arjun Rao,45.0,Female,HR,Recruiter,2025-04-06,59074.0,5.0,18.0,Resigned
+EMP0190,Kavya Patel,25.0,Female,Finance,Finance Manager,2016-06-22,143325.0,2.0,5.0,Resigned
+EMP0251,Nikhil Singh,30.0,Male,Finance,Financial Analyst,2015-10-25,123592.0,4.0,8.0,Resigned
+EMP0464,Kavya Joshi,21.0,Female,it,Software Engineer,2019-10-20,130892.0,4.0,80.0,Active
+EMP0188,Ananya Rao,58.0,Female,IT,System Administrator,2016-08-19,81092.0,3.0,3.0,Active
+EMP0170,Meera Iyer,21.0,Other,Operations,Operations Executive,2015-07-27,126958.0,4.0,1.0,Resigned
+EMP0059,  ishita kumar  ,53.0,Female,HR,Recruiter,2025-06-29,64441.0,3.0,5.0,RESIGNED
+EMP0049,Pooja Patel,,Female,Operations,Team Lead,2016-01-16,105181.0,4.0,6.0,Active
+EMP0345,Kavya Das,24.0,Female,HR,HR Executive,2022-03-07,115586.0,3.0,4.0,Active
+EMP0236,Kavya Pillai,34.0,Female,Sales,Sales Manager,2017-02-08,55173.0,1.0,6.0,Resigned
+EMP0253,Ananya Iyer,-5.0,Other,Sales,Account Manager,"Nov 21, 2019",127291.0,2.0,11.0,Resigned
+EMP0022,Meera Joshi,52.0,Other,Operations,Team Lead,2022-04-25,82361.0,4.0,16.0,Active
+EMP0314,Rahul Pillai,39.0,Male,HR,HR Executive,2021-08-21,138408.0,5.0,19.0,Resigned
+EMP0460,  vikram sharma  ,53.0,Female,Operations,Operations Manager,2020-05-27,50410.0,5.0,3.0,Resigned
+EMP0161,Kavya Singh,21.0,,HR,HR Executive,2020-09-02,139561.0,4.0,1.0,Resigned
+EMP0277,Nikhil Rao,60.0,Other,HR,HR Manager,2018-10-25,136816.0,2.0,5.0,Active
+EMP0444,Ishita Kumar,36.0,Other,Sales,Account Manager,2025-12-26,58669.0,1.0,9.0,Active
+EMP0192,Divya Rao,45.0,Other,Marketing,Marketing Executive,2021-12-24,,3.0,8.0,Active
+EMP0386,Karthik Menon,26.0,Male,Operations,Operations Executive,2016-05-19,45360.0,5.0,6.0,Active
+EMP0294,Arjun Joshi,25.0,Other,HR,HR Executive,2019-03-25,121522.0,1.0,5.0,Resigned
+EMP0414,Ishita Gupta,41.0,Other,Sales,Account Manager,2024-12-23,64296.0,3.0,15.0,Resigned
+EMP0344,Ishita Patel,56.0,Other,Operations,Operations Manager,2019-03-04,74864.0,3.0,13.0,Active
+EMP0258,Ishita Kumar,22.0,Male,Marketing,Marketing Manager,2017-07-31,35043.0,4.0,2.0,Active
+EMP0309,Pooja Sharma,40.0,Other,Sales,Sales Manager,2015-12-24,94859.0,2.0,5.0,Resigned
+EMP0150,Meera Das,35.0,Female,HR,HR Executive,2018-06-17,62066.0,1.0,11.0,Active
+EMP0131,Divya Pillai,40.0,Male,IT,QA Engineer,2017-03-24,124962.0,3.0,13.0,Active
+EMP0152,Divya Iyer,38.0,Other,IT,System Administrator,2019-03-21,38374.0,,15.0,Resigned
+EMP0360,Kavya Reddy,29.0,Female,marketing,SEO Analyst,2017-01-16,83295.0,3.0,9.0,Resigned
+EMP0100,Sneha Reddy,,Male,it,System Administrator,2019-02-12,140589.0,3.0,2.0,Resigned
+EMP0373,Nikhil Patel,50.0,Other,Marketing,Marketing Manager,2024-04-29,69520.0,5.0,6.0,Active
+EMP0088,Rohan Rao,25.0,Male,Marketing,SEO Analyst,2025-03-15,32351.0,2.0,5.0,Active
+EMP0459,Kavya Patel,36.0,Other,IT,Data Analyst,2017-08-03,117849.0,4.0,6.0,ACTIVE
+EMP0331,Ishita Gupta,28.0,Male,Marketing,Marketing Manager,2015-07-28,98251.0,1.0,0.0,Resigned
+EMP0215,Vikram Gupta,47.0,Male,HR,Recruiter,2023-04-28,89211.0,3.0,4.0,Resigned
+EMP0467,Nikhil Menon,23.0,Female,Sales,Account Manager,2017-12-14,127360.0,3.0,3.0,Active
+EMP0122,Kavya Singh,42.0,Male,Finance,Accountant,2020-08-28,145774.0,5.0,6.0,Resigned
+EMP0401,Sneha Menon,56.0,Other,,Software Engineer,2019-05-17,80657.0,4.0,1.0,Resigned
+EMP0021,Pooja Kumar,54.0,Female,HR,HR Executive,2023-11-09,22942.0,4.0,4.0,Active
+EMP0189,Rohan Joshi,48.0,Female,,System Administrator,2025-01-19,-100.0,1.0,8.0,Resigned
+EMP0072,Meera Gupta,60.0,Female,HR,HR Executive,2024-10-22,33638.0,4.0,3.0,Resigned
+EMP0107,Divya Iyer,44.0,Male,Sales,Sales Manager,2016-09-18,58444.0,3.0,45.0,Active
+EMP0271,Priya Nair,23.0,Other,Finance,Accountant,2020-06-15,139159.0,2.0,3.0,Resigned
+EMP0349,Meera Menon,38.0,Other,Marketing,Marketing Executive,2020-01-06,24961.0,2.0,15.0,Active
+EMP0436,Rohan Reddy,51.0,Male,Marketing,Marketing Executive,2020-04-15,102157.0,3.0,2.0,Active
+EMP0103,Rohan Das,60.0,Male,Sales,Sales Manager,2024-04-01,126521.0,5.0,15.0,Active
